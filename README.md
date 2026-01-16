@@ -1,0 +1,1 @@
+# Practica_12_algoritmos_en_paralelo
